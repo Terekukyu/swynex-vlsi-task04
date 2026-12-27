@@ -1,0 +1,28 @@
+SWYNEX VLSI INTERNSHIP - TASK 04
+DOCUMENT TIMING AND RESULTS
+
+Evidence files:
+1. simulation-log.txt
+   Complete Icarus Verilog simulation output.
+
+2. ../output/task04_timing.vcd
+   Generated simulation waveform.
+
+3. ../output/timing-results.csv
+   Expected versus observed output and simulation observation intervals.
+
+4. ../output/completed-validation-template.csv
+   Additional validation scenarios.
+
+5. ../output/test_vectors.mem
+   Sixteen generated input and expected-output vectors.
+
+Simulation:
+Simulator: Icarus Verilog
+Waveform viewer: GTKWave
+Design: logic_controller
+Test cases: 16 CSV vectors + 3 additional scenarios.
+
+Timing limitation:
+The reported interval is a testbench observation interval.
+It is not a physical cell propagation delay or post-layout timing result.
